@@ -41,3 +41,4 @@
 
 ## Anomalies
 *   [Dust Echoes](https://github.com/AbyssalUncreations/Empire-of-Light-Wiki/wiki/Dust-Echoes)
+*   Bleed
