@@ -1,1 +1,1 @@
-# The First Implementation of the GMV Technique
+# The GMV Technique and Conscious Human Subjects
