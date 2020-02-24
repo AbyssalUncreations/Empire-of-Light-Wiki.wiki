@@ -3,38 +3,38 @@
 
 ## People
 ### SEC-τ Agents
-Silver
-Lamplighter
-Murmur
-Excavator
+*   Silver
+*   Lamplighter
+*   Murmur
+*   Excavator
 ### SEC-τ Research and Support Staff
-R
+*   R
 ### Governmental Employees
-Todd Greggson
+*   Todd Greggson
 ### Misc.
-Eugenia
+*   Eugenia
 
 ## Places
-Alaska 16
-Washington DC
+*   Alaska 16
+*   Washington DC
 
 ## Events
 ### Geopolitical Events
-The Big War (rename me plz)
-The Australian Worker's Revolt
-The Cold War (could also be renamed)
+*   The Big War (rename me plz)
+*   The Australian Worker's Revolt
+*   The Cold War (could also be renamed)
 ### SEC-τ Specific Events
-The Formation of SEC-τ
-The Acquisition of the GMV Technique
-The First Implementation of the GMV Technique and Excavator's Death
-R's Murder
+*   The Formation of SEC-τ
+*   The Acquisition of the GMV Technique
+*   The First Implementation of the GMV Technique and Excavator's Death
+*   R's Murder
 ### Personal Events
 
 ## Organizations
-SEC-τ
-The Apricot Initiative
-The CIA
+*   SEC-τ
+*   The Apricot Initiative
+*   The CIA
 ## Objects
 
 ## Technologies
-The GMV Technique
+*   The GMV Technique
