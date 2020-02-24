@@ -31,9 +31,9 @@
 ### Personal Events
 
 ## Organizations
-*   SEC-τ
-*   The Apricot Initiative
-*   The CIA
+*   [SEC-τ](https://github.com/AbyssalUncreations/Empire-of-Light-Wiki/wiki/SEC-τ)
+*   [The Apricot Initiative](https://github.com/AbyssalUncreations/Empire-of-Light-Wiki/wiki/The-Apricot-Initiative)
+*   [The CIA](https://github.com/AbyssalUncreations/Empire-of-Light-Wiki/wiki/The-CIA)
 ## Objects
 
 ## Technologies
