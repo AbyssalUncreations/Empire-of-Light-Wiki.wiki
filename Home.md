@@ -26,8 +26,8 @@
 ### SEC-τ Specific Events
 *   The Formation of SEC-τ
 *   The Acquisition of the GMV Technique
-*   The First Implementation of the GMV Technique and Excavator's Death
-*   R's Murder
+*   [The First Implementation of the GMV Technique and Excavator's Death](https://github.com/AbyssalUncreations/Empire-of-Light-Wiki/wiki/The-First-Implementation-of-the-GMV-Technique-and-Excavator's-Death)
+*   [R's Murder](https://github.com/AbyssalUncreations/Empire-of-Light-Wiki/wiki/R's-Murder)
 ### Personal Events
 
 ## Organizations
